@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Movie Catalog</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Movie Catalog with Ratings</h2>
+
+<form action="add_movie.php" method="POST" onsubmit="return validateForm()">
+    <input type="text" name="movie_name" id="movie_name" placeholder="Movie Name">
+    <input type="text" name="genre" id="genre" placeholder="Genre">
+    <input type="number" name="rating" id="rating" placeholder="Rating (1-5)">
+    <button type="submit">Add Movie</button>
+</form>
+
+<script src="script.js"></script>
+</body>
+</html>
